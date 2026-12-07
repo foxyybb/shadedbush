@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Assertion SYSTEM "https://raw.githubusercontent.com/foxyybb/shadedbush/refs/heads/main/pf-directory.dtd">
+<Assertion xmlns="urn:oasis:names:tc:SAML:2.0:assertion">
+  <Issuer>pf-directory-timing-oracle</Issuer>
+</Assertion>
