@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Assertion xmlns="urn:oasis:names:tc:SAML:2.0:assertion">
+  <Issuer>PF-REMOTE-HTTP-CONTROL</Issuer>
+</Assertion>
